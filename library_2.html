@@ -100,6 +100,14 @@
   margin-top: 0.6em;
 }
 
+.exercise-heading {
+  margin: 1em 0 0.25em;
+}
+
+.exercise-heading + .exercise-box {
+  margin-top: 0;
+}
+
 </style>
 
 
@@ -255,7 +263,7 @@
     </ul>
 </div>
 
-<h2 id="例題1 文字の変換（大文字・小文字）">文字の変換（大文字・小文字）例題1</h2>
+<h2 id="例題1 文字の変換（大文字・小文字）">例題1 文字の変換（大文字・小文字）</h2>
 <div class="code-example">
  <p class="title">大文字・小文字の変換</p>
  <p>
@@ -274,6 +282,7 @@ upper: APPLE ORANGE BANANA
 lower: apple orange banana</pre>
 </div>
 
+<h3 class="exercise-heading">練習問題1</h3>
 <div class="exercise-box">
     <p>これまで使っている <code>Exercise_Notebook.ipynb</code> のノートブックに続けて、以下の実習をしましょう。</p>
     <ol>
@@ -284,7 +293,7 @@ lower: apple orange banana</pre>
     </ol>
 </div>
 
-<h2 id="例題2 前後の空白の削除">前後の空白の削除 例題2</h2>
+<h2 id="例題2 前後の空白の削除">例題2 前後の空白の削除</h2>
 <div class="code-example">
   <p class="title">前後の空白の削除</p>
   <p>
@@ -316,6 +325,7 @@ lstrip: 'hello world   '
 rstrip: '   hello world'</pre>
 </div>
 
+<h3 class="exercise-heading">練習問題2</h3>
 <div class="exercise-box">
     <p>これまで使っている <code>Exercise_Notebook.ipynb</code> のノートブックに続けて、以下の実習をしましょう。</p>
     <ol>
@@ -328,7 +338,7 @@ rstrip: '   hello world'</pre>
     </ol>
 </div>
 
-<h2 id="例題3 文字列の分割・結合">文字列の分割・結合 例題3</h2>
+<h2 id="例題3 文字列の分割・結合">例題3 文字列の分割・結合</h2>
 <div class="code-example">
   <p class="title">文字列の分割・結合</p>
   <p>
@@ -358,6 +368,7 @@ orange
 banana</pre>
 </div>
 
+<h3 class="exercise-heading">練習問題3</h3>
 <div class="exercise-box">
     <p>これまで使っている <code>Exercise_Notebook.ipynb</code> のノートブックに続けて、以下の実習をしましょう。</p>
     <ol>
@@ -368,7 +379,7 @@ banana</pre>
     </ol>
 </div>
 
-<h2 id="例題4 書式化（format）">書式化（format）例題4</h2>
+<h2 id="例題4 書式化（format）">例題4 書式化（format）</h2>
 <div class="code-example">
   <p class="title">書式化（format）</p>
   <pre><code>formatted = "My name is {}, I like {}.".format("Mari", "tea")
@@ -382,6 +393,7 @@ print("format:", formatted)
 format: My name is Mari, I like tea.</pre>
 </div>
 
+<h3 class="exercise-heading">練習問題4</h3>
 <div class="exercise-box">
     <p>これまで使っている <code>Exercise_Notebook.ipynb</code> のノートブックに続けて、以下の実習をしましょう。</p>
     <ol>
@@ -392,7 +404,7 @@ format: My name is Mari, I like tea.</pre>
     </ol>
 </div>
 
-<h2 id="例題5 特定文字の除去・置換">特定文字の除去・置換 例題5</h2>
+<h2 id="例題5 特定文字の除去・置換">例題5 特定文字の除去・置換</h2>
 <div class="code-example">
   <p class="title">特定文字の除去・置換（replace, translate）</p>
   <pre><code>msg = "Hello, Python!"
@@ -409,6 +421,7 @@ replace: Hello, World!
 translate: ☆ello, Python♪</pre>
 </div>
 
+<h3 class="exercise-heading">練習問題5</h3>
 <div class="exercise-box">
     <p>これまで使っている <code>Exercise_Notebook.ipynb</code> のノートブックに続けて、以下の実習をしましょう。</p>
     <ol>
@@ -419,7 +432,7 @@ translate: ☆ello, Python♪</pre>
     </ol>
 </div>
 
-<h2 id="例題6 文字列のチェック（先頭・末尾）">文字列のチェック（先頭・末尾） 例題6</h2>
+<h2 id="例題6 文字列のチェック（先頭・末尾）">例題6 文字列のチェック（先頭・末尾）</h2>
 <div class="code-example">
   <p class="title">文字列のチェック（先頭・末尾）</p>
   <p>
@@ -451,6 +464,7 @@ endswith('.pdf'): True
 endswith('.txt'): False</pre>
 </div>
 
+<h3 class="exercise-heading">練習問題6</h3>
 <div class="exercise-box">
     <p>これまで使っている <code>Exercise_Notebook.ipynb</code> のノートブックに続けて、以下の実習をしましょう。</p>
     <ol>
@@ -459,14 +473,14 @@ endswith('.txt'): False</pre>
         # 文字列 <code>"https://example.com/index.html"</code> を変数 <code>url</code> に代入しなさい。<br>
         # <code>url.startswith("https://")</code> の結果を出力しなさい。<br>
         # <code>url.endswith(".html")</code> と <code>url.endswith(".php")</code> の結果を出力しなさい。<br>
-        # 好きなファイル名（例：<code>"data_01.csv"</code> など）を変数 <code>filename</code> に代入し、<br>
-        # そのファイルが <code>".csv"</code> で終わっているかどうかを <code>endswith()</code> で調べて出力しなさい。</li>
+        # ファイル名を表す文字列（例：<code>"report_2025.pdf"</code>）を変数 <code>filename</code> に代入し、<br>
+        # その文字列が <code>".pdf"</code> で終わっているかどうかを <code>endswith()</code> で調べて出力しなさい。</li>
     </ol>
 </div>
 
 <h2 id="発展 標準ライブラリを使ったテキスト処理">発展：標準ライブラリを使ったテキスト処理</h2>
 
-<h2 id="例題7 パターン検索（正規表現）">パターン検索（正規表現）例題7</h2>
+<h2 id="例題7 パターン検索（正規表現）">例題7 パターン検索（正規表現）</h2>
 <div class="code-example">
   <p class="title">パターン検索（正規表現）</p>
 
@@ -486,6 +500,7 @@ print("re.findall:", found)
 re.findall: ['apples']</pre>
 </div>
 
+<h3 class="exercise-heading">練習問題7</h3>
 <div class="exercise-box">
     <p>これまで使っている <code>Exercise_Notebook.ipynb</code> のノートブックに続けて、以下の実習をしましょう。</p>
     <ol>
@@ -496,7 +511,7 @@ re.findall: ['apples']</pre>
     </ol>
 </div>
 
-<h2 id="例題8 整形（textwrap）">整形（textwrap）例題8</h2>
+<h2 id="例題8 整形（textwrap）">例題8 整形（textwrap）</h2>
 <div class="code-example">
   <p class="title">整形（textwrap）</p>
 
@@ -517,6 +532,7 @@ handling simple and
 clear.</pre>
 </div>
 
+<h3 class="exercise-heading">練習問題8</h3>
 <div class="exercise-box">
     <p>これまで使っている <code>Exercise_Notebook.ipynb</code> のノートブックに続けて、以下の実習をしましょう。</p>
     <ol>
